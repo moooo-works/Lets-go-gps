@@ -158,6 +158,11 @@ configurations.configureEach {
 
 dependencies {
     implementation("com.google.android.gms:play-services-location:21.3.0")
+    constraints {
+        implementation("com.google.android.gms:play-services-base:18.9.0") {
+            because("GoogleApiManager must handle SecurityException when restoring the mock-location listener after reconnecting")
+        }
+    }
     testImplementation(libs.robolectric)
     implementation(libs.hilt.navigation.compose)
 

@@ -6,13 +6,13 @@
 
 工作目錄: /Users/mori/side-project/Lets-go-gps
 
-分支: main
+分支: fix/mock-location-reconnect-crash
 
-目前工作: A-088 已完成 Agentflow 設定遷移。A-077 的歷史套件驗證記錄仍見[追蹤](artifacts/A-077/tracker.md)。
+目前工作: A-089 更新 SDK 處理重連權限例外，待重現原始時序。A-077 的歷史套件驗證記錄仍見[追蹤](artifacts/A-077/tracker.md)。
 
 已驗證: Agentflow 設定已更新到 schema 15。1.4.4 送審、合併與測試結果見 [A-087 報告](artifacts/A-087/report.md)。
 
-下一步: 等待新需求。
+下一步: 如有對應機型與重現步驟，驗證模擬定位權限拒絕後的重連。
 
 封存紀錄: .agentflow/devlog.archive.md。
 
@@ -739,3 +739,25 @@
 ---
 
 # → 提問 / A-089 (Takeshi Mori)
+
++ 剛剛查驗到閃退的問題，可以一併修正嗎？
+
+  使用者已提供兩份模擬定位權限 `SecurityException` 堆疊，皆出現在 Google Play Services 重連時重新註冊監聽器。
+
+# → 回覆 / A-089
+
+* _2026-12-09 13:57:12 +0800_
+
+1. 「剛剛查驗到閃退的問題，可以一併修正嗎？」
+
+   將 Google Play Services Base 更新至 18.9.0，以處理重連重新註冊時的權限例外。兩項修正已打成同一個獨立測試版，可在 Pixel 7 Pro 冷啟動。尚未在實機重現原本的重連時序。
+
+人工程式碼審查風險評為**中**。依賴同時供其他 Google Play Services 元件使用，Debug 與 Release 皆解析到 18.9.0。
+
+## 問題（集中列出，附建議預設值）
+
+- 無。
+
+---
+
+# → 提問 / A-090 (Takeshi Mori)
