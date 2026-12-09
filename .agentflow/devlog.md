@@ -6,13 +6,13 @@
 
 工作目錄: /Users/mori/side-project/Lets-go-gps
 
-分支: main
+分支: feat/firebase-analytics
 
-目前工作: A-088 已完成 Agentflow 設定遷移。A-077 的歷史套件驗證記錄仍見[追蹤](artifacts/A-077/tracker.md)。
+目前工作: A-089 已加入 Firebase Analytics。A-077 的歷史套件驗證記錄仍見[追蹤](artifacts/A-077/tracker.md)。
 
 已驗證: Agentflow 設定已更新到 schema 15。1.4.4 送審、合併與測試結果見 [A-087 報告](artifacts/A-087/report.md)。
 
-下一步: 等待新需求。
+下一步: 上架前核對資料安全揭露與 Analytics 事件報表。
 
 封存紀錄: .agentflow/devlog.archive.md。
 
@@ -739,3 +739,23 @@
 ---
 
 # → 提問 / A-089 (Takeshi Mori)
+
++ 加上去
+
+# → 回覆 / A-089
+
+* _2026-12-09 17:13:53 +0800_
+
+1. 「加上去」
+
+   加入 Firebase Analytics 基本使用統計，停用 Analytics 的廣告 ID 蒐集與預設廣告個人化。Pixel 7 Pro 的獨立測試版產生 `session_start` 與 `screen_view`，測試上傳收到 HTTP 204。Firebase DebugView 尚未顯示事件。
+
+人工程式碼審查風險評為**高**，因為正式上架後會新增使用量資料蒐集。上架前需核對現有隱私政策、同意設定與 Google Play 資料安全揭露。
+
+## 問題（集中列出，附建議預設值）
+
+- 無。
+
+---
+
+# → 提問 / A-090 (Takeshi Mori)

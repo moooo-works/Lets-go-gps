@@ -177,8 +177,9 @@ dependencies {
     implementation(libs.material.icons.extended)
     implementation(libs.reorderable)
 
-    // Firebase Crashlytics (crash reporting; works without GMS via its own upload)
+    // Firebase usage measurement and crash reporting
     implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.analytics)
     implementation(libs.firebase.crashlytics)
 
     // Gson
