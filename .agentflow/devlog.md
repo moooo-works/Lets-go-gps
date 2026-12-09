@@ -8,11 +8,11 @@
 
 分支: main
 
-目前工作: A-087已完成執行，見[報告](artifacts/A-087/report.md)及[追蹤](artifacts/A-087/tracker.md)。保留[A077先前恢復入口](artifacts/A-077/tracker.md)，未刪除或冒稱其環境診斷全部通過。
+目前工作: A-088 已完成 Agentflow 設定遷移。A-077 的歷史套件驗證記錄仍見[追蹤](artifacts/A-077/tracker.md)。
 
-已驗證: 1.4.4正式版在Play審查中、PR66/67合併、335單元測試0失敗與新版Pixel11/11通過；清理約8.18GB，當下可用12.62GB。
+已驗證: Agentflow 設定已更新到 schema 15。1.4.4 送審、合併與測試結果見 [A-087 報告](artifacts/A-087/report.md)。
 
-下一步: 等Google審查通過後自動推出；沒有背景監看排程。等待下一個需求，A077先前恢復入口保留。
+下一步: 等待新需求。
 
 封存紀錄: .agentflow/devlog.archive.md。
 
@@ -721,3 +721,21 @@
 ---
 
 # → 提問 / A-088 (Takeshi Mori)
+
++ godev
+
+# → 回覆 / A-088
+
+* _2026-12-09 12:00:22 +0800_
+
+已將 Agentflow 專案設定從 schema 13 遷移至 15，補上 `save-evidence: off`，並把下次版本查詢日期設為 2026-12-11（UTC）。
+
+遷移前備份位於本機 `/private/tmp/lets-go-gps-A-088-config-lifze_o_/ag.original.json`，SHA-256 為 `3b63e23c15c287f2182e215d69915a591dd5fbb1091c99aad8f09419e7818183`。
+
+## 問題（集中列出，附建議預設值）
+
+- 無。
+
+---
+
+# → 提問 / A-089 (Takeshi Mori)

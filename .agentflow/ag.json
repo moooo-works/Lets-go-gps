@@ -1,5 +1,5 @@
 {
-  "schema-version": 13,
+  "schema-version": 15,
   "switches": {
     "omit-asker": "off",
     "inline-reply": "off",
@@ -8,7 +8,8 @@
     "omit-wip": "off",
     "notebook-name": "devlog.md",
     "ag-dir": ".agentflow",
-    "saving-mode": "off"
+    "saving-mode": "off",
+    "save-evidence": "off"
   },
   "pipeline-roles": {
     "requirements": "better",
@@ -56,5 +57,5 @@
       "model-family": "claude"
     }
   ],
-  "next_update_date": "2026-10-31"
+  "next_update_date": "2026-12-11"
 }
